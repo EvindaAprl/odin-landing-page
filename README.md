@@ -17,7 +17,7 @@ This is my second project from the **Foundations Course** at [The Odin Project](
 
 ## 🖼️ Image Credits
 
-- All images used in this project were sourced for free from **Unsplash**
+- All images used in this project were sourced for free from **Pexels** and **Pixabay**.
 
 ---
 
